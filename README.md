@@ -1,6 +1,6 @@
 # SharedInference
 
-Distributed inference across consumer GPUs. Models are split by layer across computers and served through an OpenAI-compatible API.
+Distributed LLM inference across consumer GPUs. Models are split by layer across computers and served through an OpenAI-compatible API.
 
 Contributors stake and receive payments in SOL on Solana devnet. Built with Python, PyTorch, PostgreSQL/TimescaleDB, and a C++ web server.
 
